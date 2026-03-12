@@ -1,14 +1,3 @@
----
-AIGC:
-    ContentProducer: Minimax Agent AI
-    ContentPropagator: Minimax Agent AI
-    Label: AIGC
-    ProduceID: "00000000000000000000000000000000"
-    PropagateID: "00000000000000000000000000000000"
-    ReservedCode1: 3045022100e52c970efd1ef6e6406b7ed736530279e924b64ae253aca27ecf4afed07e3ceb02202a855725f44e9d0092b583dfa6cd7a375348bd7f2ac659d68ed246b8aa42cabc
-    ReservedCode2: 3045022020b428c17326372cf7ad416ccea3156241cf76c34eafe37a7edd79616b52f0f4022100999de7fafa5621da3b5e58477e89b6d6bd0c0b0fef134900079d5226aa418b41
----
-
 # 🗣️ SayWeb
 
 ---
