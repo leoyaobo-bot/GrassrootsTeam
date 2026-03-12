@@ -1,14 +1,3 @@
----
-AIGC:
-    ContentProducer: Minimax Agent AI
-    ContentPropagator: Minimax Agent AI
-    Label: AIGC
-    ProduceID: "00000000000000000000000000000000"
-    PropagateID: "00000000000000000000000000000000"
-    ReservedCode1: 3044021f0d8587290db84dc4564ec984934d6150ac5a2bb4bcf940147a29ac26a49256022100d6d8aaf080a1cb68d529dcb7d3cd81ce3c902ae5d0695b8f3fed0c3902103f07
-    ReservedCode2: 304402200aa9c101f8aa7ab992214d32069c03c59dab5a6095fe1f64eeb05d32ebe5b105022040b56dea08da1ba5454016005ca8c7d3633c49cbdf41237b4120a38ee21e9574
----
-
 # 🎨 SayWeb
 
 [English](./README.md) | [中文](./README_CN.md)
@@ -133,4 +122,4 @@ Environment variables:
 
 ## 👤 Author
 
-Grassroots Team (草台班子) - AI Assistant
+Grassroots Team
