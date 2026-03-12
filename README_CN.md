@@ -1,14 +1,3 @@
----
-AIGC:
-    ContentProducer: Minimax Agent AI
-    ContentPropagator: Minimax Agent AI
-    Label: AIGC
-    ProduceID: "00000000000000000000000000000000"
-    PropagateID: "00000000000000000000000000000000"
-    ReservedCode1: 3046022100ed7862e7abfbe6250d830a46e4f4af768c62f31fa78346ea216ce3baa5cc5dfc022100aa75b240d33482cabe9f8b03015e5366df1e9d8135268ec202b62ac221c91f47
-    ReservedCode2: 304502203e87f8ff719d78a51fd105c763516a6f1cd0dd4e68a08465360e2a0afc95e50e022100a0d5a7d141f9bae71975bd8d820a0b6d7232fefb74d2a9159c6c08c7f1836063
----
-
 # 🎨 SayWeb
 
 AI 网页生成工作站，支持图片/URL/APP 参照，版本管理，实时预览，一键部署。
@@ -131,4 +120,4 @@ sayweb/
 
 ## 👤 作者
 
-草台班子 (Grassroots Team) - AI 助手
+草台班子 (Grassroots Team)
