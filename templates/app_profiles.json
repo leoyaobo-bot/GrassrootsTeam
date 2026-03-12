@@ -1,0 +1,338 @@
+{
+  "电商": {
+    "天猫": {
+      "name": "天猫",
+      "category": "电商",
+      "layout": ["header", "search", "categories", "banner", "product_grid", "tabbar"],
+      "colors": {"primary": "#FF0030", "secondary": "#FFF5F5", "background": "#F5F5F5", "accent": "#FF4D4D"},
+      "components": ["search_bar_with_scan", "category_icons", "carousel_banner", "product_card", "bottom_nav"],
+      "style": "colorful",
+      "fonts": ["PingFang SC", "Microsoft YaHei"],
+      "description": "综合电商平台，商品丰富，营销活动多"
+    },
+    "京东": {
+      "name": "京东",
+      "category": "电商",
+      "layout": ["header", "search", "banner", "categories", "product_list", "tabbar"],
+      "colors": {"primary": "#E4393C", "secondary": "#FFF5F5", "background": "#F5F5F5", "accent": "#FF6B6B"},
+      "components": ["search_bar", "carousel_banner", "icon_grid", "product_card", "bottom_nav"],
+      "style": "modern",
+      "fonts": ["PingFang SC", "Microsoft YaHei"],
+      "description": "品质电商，自营为主，物流快速"
+    },
+    "淘宝": {
+      "name": "淘宝",
+      "category": "电商",
+      "layout": ["header", "search", "banner", "categories", "recommend", "tabbar"],
+      "colors": {"primary": "#FF5000", "secondary": "#FFF5E6", "background": "#F5F5F5", "accent": "#FF7835"},
+      "components": ["search_bar", "carousel_banner", "category_icons", "recommend_feed", "product_card", "bottom_nav"],
+      "style": "colorful",
+      "fonts": ["PingFang SC", "Microsoft YaHei"],
+      "description": "万能淘宝，什么都有，内容丰富"
+    },
+    "拼多多": {
+      "name": "拼多多",
+      "category": "电商",
+      "layout": ["header", "search", "categories", "product_grid", "tabbar"],
+      "colors": {"primary": "#E02E24", "secondary": "#FFF0F0", "background": "#F5F5F5", "accent": "#FF4040"},
+      "components": ["search_bar", "category_icons", "product_card_with_price", "group_buy_badge", "bottom_nav"],
+      "style": "colorful",
+      "fonts": ["PingFang SC", "Microsoft YaHei"],
+      "description": "社交电商，拼团低价，裂变传播"
+    },
+    "唯品会": {
+      "name": "唯品会",
+      "category": "电商",
+      "layout": ["header", "search", "brand_banner", "flash_sale", "product_grid", "tabbar"],
+      "colors": {"primary": "#E7242C", "secondary": "#FFF5F5", "background": "#F5F5F5", "accent": "#FF4040"},
+      "components": ["search_bar", "brand_carousel", "countdown_timer", "product_card", "bottom_nav"],
+      "style": "modern",
+      "fonts": ["PingFang SC", "Microsoft YaHei"],
+      "description": "品牌特卖，限时折扣"
+    }
+  },
+  "社交": {
+    "微信": {
+      "name": "微信",
+      "category": "社交",
+      "layout": ["top_bar", "content", "bottom_nav"],
+      "colors": {"primary": "#07C160", "secondary": "#F5F5F5", "background": "#F5F5F5", "accent": "#09CE6F"},
+      "components": ["chat_list", "contact_list", "moments_feed", "bottom_nav"],
+      "style": "minimal",
+      "fonts": ["PingFang SC", "Microsoft YaHei"],
+      "description": "国民社交应用，聊天朋友圈小程序"
+    },
+    "小红书": {
+      "name": "小红书",
+      "category": "社交",
+      "layout": ["header", "search", "waterfall", "tabbar"],
+      "colors": {"primary": "#FE2C55", "secondary": "#FFFFFF", "background": "#FFFFFF", "accent": "#FF4D7A"},
+      "components": ["search_bar", "user_avatar", "waterfall_feed", "image_card", "interaction_buttons", "bottom_nav"],
+      "style": "minimal",
+      "fonts": ["PingFang SC", "Microsoft YaHei"],
+      "description": "种草社区，瀑布流内容，社交属性强"
+    },
+    "微博": {
+      "name": "微博",
+      "category": "社交",
+      "layout": ["top_nav", "timeline", "bottom_nav"],
+      "colors": {"primary": "#E6162D", "secondary": "#FFFFFF", "background": "#F5F5F5", "accent": "#FF4040"},
+      "components": ["top_search", "timeline_feed", "post_card", "action_bar", "bottom_nav"],
+      "style": "modern",
+      "fonts": ["PingFang SC", "Microsoft YaHei"],
+      "description": "社交媒体，信息流，热点话题"
+    },
+    "抖音": {
+      "name": "抖音",
+      "category": "社交",
+      "layout": ["fullscreen_video", "bottom_bar"],
+      "colors": {"primary": "#000000", "secondary": "#FFFFFF", "background": "#000000", "accent": "#FFFFFF"},
+      "components": ["video_player", "user_info", "action_buttons", "comment_list", "bottom_input"],
+      "style": "dark",
+      "fonts": ["PingFang SC", "Microsoft YaHei"],
+      "description": "短视频平台，全屏沉浸式体验"
+    },
+    "陌陌": {
+      "name": "陌陌",
+      "category": "社交",
+      "layout": ["header", "content_tabs", "user_grid", "bottom_nav"],
+      "colors": {"primary": "#FFB400", "secondary": "#FFF8E0", "background": "#F5F5F5", "accent": "#FFC933"},
+      "components": ["avatar_carousel", "tab_bar", "user_card", "bottom_nav"],
+      "style": "colorful",
+      "fonts": ["PingFang SC", "Microsoft YaHei"],
+      "description": "陌生人社交，直播互动"
+    }
+  },
+  "本地生活": {
+    "美团": {
+      "name": "美团",
+      "category": "本地生活",
+      "layout": ["header", "search", "categories", "content", "tabbar"],
+      "colors": {"primary": "#FF6600", "secondary": "#FFF5E6", "background": "#F5F5F5", "accent": "#FF8533"},
+      "components": ["search_bar", "icon_grid", "horizontal_scroll", "list_item", "bottom_nav"],
+      "style": "minimal",
+      "fonts": ["PingFang SC", "Microsoft YaHei"],
+      "description": "本地生活服务，吃喝玩乐全覆盖"
+    },
+    "大众点评": {
+      "name": "大众点评",
+      "category": "本地生活",
+      "layout": ["header", "search", "location", "tabs", "recommend_list"],
+      "colors": {"primary": "#FF6310", "secondary": "#FFF5E6", "background": "#F5F5F5", "accent": "#FF7835"},
+      "components": ["search_bar", "location_picker", "filter_tabs", "shop_card", "rating_stars"],
+      "style": "modern",
+      "fonts": ["PingFang SC", "Microsoft YaHei"],
+      "description": "消费点评，本地商家推荐"
+    },
+    "饿了么": {
+      "name": "饿了么",
+      "category": "本地生活",
+      "layout": ["header", "location", "banner", "shops_list", "bottom_nav"],
+      "colors": {"primary": "#0085FF", "secondary": "#E6F3FF", "background": "#F5F5F5", "accent": "#0099FF"},
+      "components": ["location_picker", "carousel", "shop_list", "food_card", "bottom_nav"],
+      "style": "modern",
+      "fonts": ["PingFang SC", "Microsoft YaHei"],
+      "description": "外卖订餐，生活服务"
+    },
+    "高德地图": {
+      "name": "高德地图",
+      "category": "本地生活",
+      "layout": ["map_fullscreen", "search_bar", "bottom_sheet"],
+      "colors": {"primary": "#009AF9", "secondary": "#FFFFFF", "background": "#FFFFFF", "accent": "#00B0FF"},
+      "components": ["map_view", "search_input", "route_planning", "poi_card", "navigation_buttons"],
+      "style": "minimal",
+      "fonts": ["PingFang SC", "Microsoft YaHei"],
+      "description": "地图导航，位置服务"
+    }
+  },
+  "工具": {
+    "支付宝": {
+      "name": "支付宝",
+      "category": "工具",
+      "layout": ["header", "functions_grid", "balance_card", "services_list", "bottom_nav"],
+      "colors": {"primary": "#1677FF", "secondary": "#E6F0FF", "background": "#F5F5F5", "accent": "#4096FF"},
+      "components": ["avatar_header", "function_icons", "balance_display", "quick_services", "bottom_nav"],
+      "style": "modern",
+      "fonts": ["PingFang SC", "Microsoft YaHei"],
+      "description": "支付工具，金融生活服务"
+    },
+    "钉钉": {
+      "name": "钉钉",
+      "category": "tool",
+      "layout": ["top_nav", "workspace", "messages", "contacts", "bottom_nav"],
+      "colors": {"primary": "#0089FF", "secondary": "#E6F3FF", "background": "#F5F5F5", "accent": "#00A3FF"},
+      "components": ["search_bar", "workspace_shortcuts", "message_list", "contact_list", "bottom_nav"],
+      "style": "modern",
+      "fonts": ["PingFang SC", "Microsoft YaHei"],
+      "description": "企业通讯，协同办公"
+    },
+    "Keep": {
+      "name": "Keep",
+      "category": "工具",
+      "layout": ["header", "banners", "course_grid", "community_feed", "bottom_nav"],
+      "colors": {"primary": "#FF4D2E", "secondary": "#FFF0ED", "background": "#F5F5F5", "accent": "#FF6B54"},
+      "components": ["user_profile", "course_card", "workout_feed", "stats_display", "bottom_nav"],
+      "style": "modern",
+      "fonts": ["PingFang SC", "Microsoft YaHei"],
+      "description": "健身运动，课程社区"
+    },
+    "剪映": {
+      "name": "剪映",
+      "category": "工具",
+      "layout": ["preview_area", "timeline", "tools_panel", "effects_bar"],
+      "colors": {"primary": "#FF2D55", "secondary": "#1C1C1E", "background": "#000000", "accent": "#FF4D7A"},
+      "components": ["video_preview", "timeline_editor", "tool_icons", "effects_panel", "export_button"],
+      "style": "dark",
+      "fonts": ["PingFang SC", "Microsoft YaHei"],
+      "description": "视频编辑，创作工具"
+    },
+    "Notion": {
+      "name": "Notion",
+      "category": "工具",
+      "layout": ["sidebar", "content_area", "block_editor"],
+      "colors": {"primary": "#000000", "secondary": "#FFFFFF", "background": "#FFFFFF", "accent": "#007AFF"},
+      "components": ["sidebar_nav", "page_tree", "block_content", "database_view", "command_menu"],
+      "style": "minimal",
+      "fonts": ["Inter", "system-ui"],
+      "description": "笔记工具，知识管理"
+    }
+  },
+  "资讯": {
+    "今日头条": {
+      "name": "今日头条",
+      "category": "资讯",
+      "layout": ["top_nav", "tabs", "news_feed", "bottom_nav"],
+      "colors": {"primary": "#FF0000", "secondary": "#FFF5F5", "background": "#F5F5F5", "accent": "#FF3333"},
+      "components": ["top_search", "category_tabs", "news_card", "video_thumbnail", "bottom_nav"],
+      "style": "modern",
+      "fonts": ["PingFang SC", "Microsoft YaHei"],
+      "description": "资讯推荐，个性化内容"
+    },
+    "知乎": {
+      "name": "知乎",
+      "category": "资讯",
+      "layout": ["top_nav", "tabs", "answer_feed", "bottom_nav"],
+      "colors": {"primary": "#0084FF", "secondary": "#E6F3FF", "background": "#F5F5F5", "accent": "#00A3FF"},
+      "components": ["search_bar", "tab_bar", "answer_card", "question_link", "bottom_nav"],
+      "style": "minimal",
+      "fonts": ["PingFang SC", "Microsoft YaHei"],
+      "description": "问答社区，知识分享"
+    },
+    "得到": {
+      "name": "得到",
+      "category": "资讯",
+      "layout": ["header", "banners", "course_list", "books_grid", "bottom_nav"],
+      "colors": {"primary": "#E9614E", "secondary": "#FDF0EF", "background": "#F5F5F5", "accent": "#FF7B6B"},
+      "components": ["course_card", "book_cover", "audio_player", "learning_progress", "bottom_nav"],
+      "style": "modern",
+      "fonts": ["PingFang SC", "Microsoft YaHei"],
+      "description": "知识服务，在线课程"
+    },
+    "36氪": {
+      "name": "36氪",
+      "category": "资讯",
+      "layout": ["top_nav", "hero_article", "news_grid", "category_tabs"],
+      "colors": {"primary": "#2F66F6", "secondary": "#E6EDFF", "background": "#F5F5F5", "accent": "#4D86FF"},
+      "components": ["hero_banner", "article_card", "news_list", "topic_tags"],
+      "style": "modern",
+      "fonts": ["PingFang SC", "Microsoft YaHei"],
+      "description": "科技创业，深度报道"
+    }
+  },
+  "音乐视频": {
+    "网易云音乐": {
+      "name": "网易云音乐",
+      "category": "音乐",
+      "layout": ["header", "tabs", "content_area", "player_bar"],
+      "colors": {"primary": "#E61E32", "secondary": "#FA2830", "background": "#F5F5F5", "accent": "#FF4040"},
+      "components": ["search_bar", "tab_navigation", "song_list", "album_cover", "music_player"],
+      "style": "modern",
+      "fonts": ["PingFang SC", "Microsoft YaHei"],
+      "description": "在线音乐，歌单社区"
+    },
+    "QQ音乐": {
+      "name": "QQ音乐",
+      "category": "音乐",
+      "layout": ["header", "discover_tabs", "content", "player_dock"],
+      "colors": {"primary": "#31C27C", "secondary": "#E8F8F0", "background": "#F5F5F5", "accent": "#4FD186"},
+      "components": ["search_bar", "discover_tabs", "song_card", "album_art", "player_controls"],
+      "style": "modern",
+      "fonts": ["PingFang SC", "Microsoft YaHei"],
+      "description": "正版音乐，智能推荐"
+    },
+    "爱奇艺": {
+      "name": "爱奇艺",
+      "category": "视频",
+      "layout": ["header", "hero_banner", "category_tabs", "video_grid", "bottom_nav"],
+      "colors": {"primary": "#00C8FF", "secondary": "#E6FBFF", "background": "#F5F5F5", "accent": "#00D9FF"},
+      "components": ["search_bar", "carousel_banner", "category_tabs", "video_card", "bottom_nav"],
+      "style": "modern",
+      "fonts": ["PingFang SC", "Microsoft YaHei"],
+      "description": "视频会员，影视综艺"
+    },
+    "腾讯视频": {
+      "name": "腾讯视频",
+      "category": "视频",
+      "layout": ["header", "banner", "channels", "video_list", "bottom_nav"],
+      "colors": {"primary": "#FA2D48", "secondary": "#FFE6EA", "background": "#F5F5F5", "accent": "#FF4D6A"},
+      "components": ["search_bar", "big_banner", "channel_tabs", "video_card", "bottom_nav"],
+      "style": "modern",
+      "fonts": ["PingFang SC", "Microsoft YaHei"],
+      "description": "在线视频，VIP会员"
+    },
+    "B站": {
+      "name": "哔哩哔哩",
+      "category": "视频",
+      "layout": ["header", "banner", "category_nav", "video_grid", "bottom_nav"],
+      "colors": {"primary": "#00A1D6", "secondary": "#E6F7FF", "background": "#F5F5F5", "accent": "#00B5E5"},
+      "components": ["search_bar", "carousel", "category_icons", "video_cover", "bottom_nav"],
+      "style": "modern",
+      "fonts": ["PingFang SC", "Microsoft YaHei"],
+      "description": "弹幕视频，二次元社区"
+    }
+  },
+  "银行": {
+    "招商银行": {
+      "name": "招商银行",
+      "category": "银行",
+      "layout": ["header", "balance_card", "functions_grid", "transactions", "bottom_nav"],
+      "colors": {"primary": "#E7502C", "secondary": "#FDF0EB", "background": "#F5F5F5", "accent": "#FF7840"},
+      "components": ["account_card", "quick_actions", "transaction_list", "investment_products", "bottom_nav"],
+      "style": "modern",
+      "fonts": ["PingFang SC", "Microsoft YaHei"],
+      "description": "银行服务，理财转账"
+    },
+    "中国银行": {
+      "name": "中国银行",
+      "category": "银行",
+      "layout": ["header", "account_overview", "services_grid", "transactions"],
+      "colors": {"primary": "#CF1124", "secondary": "#FDEEED", "background": "#F5F5F5", "accent": "#E8323C"},
+      "components": ["balance_card", "service_icons", "transaction_history", "product_recommendations"],
+      "style": "formal",
+      "fonts": ["PingFang SC", "Microsoft YaHei"],
+      "description": "国有银行，综合金融服务"
+    }
+  },
+  "游戏": {
+    "原神": {
+      "name": "原神",
+      "category": "游戏",
+      "layout": ["full_banner", "character_showcase", "events_grid", "wish_banner"],
+      "colors": {"primary": "#3D8CFF", "secondary": "#1A1A2E", "background": "#0D0D1A", "accent": "#5DADFF"},
+      "components": ["hero_banner", "character_cards", "event_list", "gacha_banner"],
+      "style": "fantasy",
+      "fonts": ["Microsoft YaHei"],
+      "description": "开放世界冒险游戏"
+    },
+    "王者荣耀": {
+      "name": "王者荣耀",
+      "category": "游戏",
+      "layout": ["hero_banner", "match_records", "heroes_grid", "news_feed"],
+      "colors": {"primary": "#FFB400", "secondary": "#FFF4D6", "background": "#1A1A2E", "accent": "#FFC933"},
+      "components": ["match_history", "hero_portraits", "news_list", "rank_display"],
+      "style": "gaming",
+      "fonts": ["Microsoft YaHei"],
+      "description": "MOBA手游"
+    }
+  }
+}
